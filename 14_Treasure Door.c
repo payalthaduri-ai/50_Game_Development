@@ -4,6 +4,8 @@
 #include <time.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
+
     int door, treasure;
 
     srand((unsigned)time(NULL));
