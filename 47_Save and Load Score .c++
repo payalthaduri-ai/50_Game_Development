@@ -3,6 +3,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int score = 120, saved = 0;
     ofstream out("score.txt");
     if (!out) { cout << "File error\n"; return 1; }
