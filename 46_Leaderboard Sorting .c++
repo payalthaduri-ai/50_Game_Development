@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int s[4] = {35, 80, 55, 65};
     for (int i = 0; i < 4; i++)
         for (int j = 0; j < 3 - i; j++)
