@@ -6,6 +6,7 @@ using namespace std;
 int attack() { return rand() % 16 + 5; }
 
 int main() {
+    printf("PAYAL THADURI");
     srand((unsigned)time(nullptr));
     int hp = 40;
     while (hp > 0) {
