@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int a[4] = {2, 5, 2, 5}, x, y;
     cout << "Choose two positions 1-4: ";
     cin >> x >> y;
