@@ -1,7 +1,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void) { 
+    printf("PAYAL THADURI");
     int a;
 
     puts("Which planet is called the Red Planet?");
