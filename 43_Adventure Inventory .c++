@@ -4,6 +4,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     vector<string> bag = {"Key", "Map", "Potion"};
     cout << "Inventory\n";
     for (const string &x : bag)
