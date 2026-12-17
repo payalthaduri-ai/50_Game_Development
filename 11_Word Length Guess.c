@@ -3,6 +3,7 @@
 #include <string.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     char word[] = "computer";
     int g, n = (int)strlen(word);
 
