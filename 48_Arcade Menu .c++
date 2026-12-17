@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int c, n, m;
     cout << "1 Add 2 Even/Odd 3 Square: ";
     cin >> c;
