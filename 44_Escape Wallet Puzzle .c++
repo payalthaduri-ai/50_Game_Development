@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int balance = 50, d;
     cout << "Balance 50. Deposit: ";
     cin >> d;
