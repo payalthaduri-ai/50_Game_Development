@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int coins = 100, c, price;
     cout << "1 Shield 40 2 Potion 20 3 Sword 70: ";
     cin >> c;
