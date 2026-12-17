@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     int coins = 100;
     int choice, cost;
 
