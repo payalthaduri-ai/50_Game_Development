@@ -4,6 +4,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     srand((unsigned)time(nullptr));
     int a = rand() % 6 + 1, b = rand() % 6 + 1;
     cout << "You: " << a << " Computer: " << b << "\n";
