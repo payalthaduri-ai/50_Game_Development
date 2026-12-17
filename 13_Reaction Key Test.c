@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     char key;
 
     puts("REACTION TEST: Type G and press Enter.");
