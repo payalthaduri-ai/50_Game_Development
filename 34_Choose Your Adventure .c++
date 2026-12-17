@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYALTHADURI");
     int c;
     cout << "1 Follow river 2 Enter cave: ";
     cin >> c;
