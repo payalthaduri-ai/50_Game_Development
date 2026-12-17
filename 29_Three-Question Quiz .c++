@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int a, s = 0;
     cout << "Capital of India? 1 Mumbai 2 New Delhi 3 Pune: ";
     cin >> a;
