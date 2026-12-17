@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     int a;
 
     printf("3, 6, 9, 12, ? Your answer: ");
