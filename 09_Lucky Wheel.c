@@ -4,6 +4,7 @@
 #include <time.h>
 
 int main(void) {
+    PRINTF("PAYAL THADURI");
     int pick, spin;
 
     srand((unsigned)time(NULL));
