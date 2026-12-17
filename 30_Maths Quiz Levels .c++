@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int a;
     for (int l = 1; l <= 3; l++) {
         int x = l * 4, y = l * 3;
