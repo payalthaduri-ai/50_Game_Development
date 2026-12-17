@@ -4,6 +4,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     srand((unsigned)time(nullptr));
     int p, t, s = 0;
     for (int i = 1; i <= 5; i++) {
