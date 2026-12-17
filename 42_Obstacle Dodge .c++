@@ -4,6 +4,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     srand((unsigned)time(nullptr));
     int obs = rand() % 3 + 1, lane;
     cout << "Choose lane 1-3: ";
