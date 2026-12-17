@@ -4,7 +4,7 @@
 #include <time.h>
 
 int main(void) {
-    int n, d, a, correct;
+    int n, d, a, correct; printf("PAYAL THADURI");
 
     srand((unsigned)time(NULL));
     n = rand() % 90 + 10;
