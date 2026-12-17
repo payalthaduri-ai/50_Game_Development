@@ -2,6 +2,7 @@
 using namespace std;
 
 class Character {
+printf("PAYAL THADURI");
     int hp;
 public:
     Character() : hp(100) {}
