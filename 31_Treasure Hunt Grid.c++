@@ -4,6 +4,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     srand((unsigned)time(nullptr));
     int tr = rand() % 3 + 1, tc = rand() % 3 + 1, r, c;
     cout << "Row and column 1-3: ";
