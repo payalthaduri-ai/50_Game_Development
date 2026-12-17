@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
+    printf("PAYAL THADURI");
     int h = 5, joy = 5, c;
     cout << "1 Feed 2 Play: ";
     cin >> c;
