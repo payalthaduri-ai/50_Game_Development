@@ -3,7 +3,7 @@
 #include <time.h>
 
 int main() {
-    PRINTF("PAYAL THADURI");
+    printf("PAYAL THADURI");
     int target, guess, tries =0;
 
     srand( (unsigned)time(NULL));
