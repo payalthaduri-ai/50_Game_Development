@@ -4,6 +4,7 @@
 #include <time.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     int u, c;
 
     const char *n[] = {"", "Rock", "Paper", "Scissors"};
