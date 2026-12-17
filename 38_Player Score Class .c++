@@ -3,6 +3,7 @@
 using namespace std;
 
 class Player {
+printf("PAYAL THADURI");
     string name;
     int score;
 public:
