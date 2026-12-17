@@ -3,7 +3,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-int main(void) {
+int main(void) {printf("PAYAL THADURI");
     int a, b, p;
 
     srand((unsigned)time(NULL));
