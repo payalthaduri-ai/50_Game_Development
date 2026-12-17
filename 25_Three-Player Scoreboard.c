@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     int s[3], i, best = 0;
 
     for (i = 0; i < 3; i++) {
