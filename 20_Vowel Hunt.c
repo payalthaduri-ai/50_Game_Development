@@ -3,6 +3,7 @@
 #include <ctype.h>
 
 int main(void) {
+    printf("PAYAL THADURI");
     char w[100];
     int i, count = 0;
 
